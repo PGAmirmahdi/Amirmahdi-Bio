@@ -36,8 +36,6 @@ I'm a tech enthusiast passionate about web & software development. I love buildi
 ---
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=pgamirmahdi&show_icons=true&theme=radical&count_private=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pgamirmahdi&layout=compact&theme=radical)  
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pgamirmahdi&theme=radical)
 
 ---
